@@ -1,0 +1,56 @@
+<svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1000" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14110f" />
+      <stop offset="50%" stop-color="#1c1613" />
+      <stop offset="100%" stop-color="#14110f" />
+    </linearGradient>
+    <linearGradient id="warmAccent" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#fb7185" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#14110f" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f59e0b" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="260" rx="16" fill="url(#bgGrad)" stroke="#2e251e" stroke-width="1.5" />
+  <rect width="1000" height="260" rx="16" fill="url(#grid)" />
+  <ellipse cx="760" cy="130" rx="280" ry="160" fill="url(#glow)" />
+
+  
+  <circle cx="820" cy="130" r="78" stroke="url(#warmAccent)" stroke-width="1.5" stroke-dasharray="10 6" opacity="0.55">
+    <animateTransform attributeName="transform" type="rotate" from="0 820 130" to="360 820 130" dur="28s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="820" cy="130" r="52" stroke="#fb7185" stroke-width="1" stroke-dasharray="4 8" opacity="0.45">
+    <animateTransform attributeName="transform" type="rotate" from="360 820 130" to="0 820 130" dur="18s" repeatCount="indefinite" />
+  </circle>
+  <text x="820" y="136" text-anchor="middle" fill="#f59e0b" font-family="monospace" font-size="22" font-weight="bold">&lt;YK/&gt;</text>
+
+  
+  <rect x="48" y="38" width="235" height="28" rx="14" fill="#231b15" stroke="#f59e0b" stroke-opacity="0.4" />
+  <circle cx="66" cy="52" r="4.5" fill="#f59e0b">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="80" y="56" fill="#fcd34d" font-family="monospace" font-size="12" letter-spacing="0.5">AVAILABLE FOR ROLES · 2026</text>
+
+  
+  <text x="48" y="122" fill="#faf5f0" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">
+    Hi, I'm <tspan fill="url(#warmAccent)">Yakir</tspan>.
+  </text>
+
+  
+  <text x="48" y="162" fill="#d6ccc2" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="400">
+    Computer Science Student &amp; Systems-Oriented Software Developer
+  </text>
+
+  
+  <text x="48" y="206" fill="#a89f96" font-family="monospace" font-size="13.5">
+    // Clean Architecture · Networking · Backend Systems · Practical Tooling
+  </text>
+</svg>

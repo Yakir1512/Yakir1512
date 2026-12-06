@@ -1,0 +1,27 @@
+<svg width="1000" height="215" viewBox="0 0 1000 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="215" rx="14" fill="#161210" stroke="#2e251e" stroke-width="1.5" />
+
+  
+  <rect x="24" y="22" width="295" height="170" rx="10" fill="#1d1714" stroke="#332820" />
+  <text x="44" y="52" fill="#f59e0b" font-family="monospace" font-size="14" font-weight="bold">01 // LANGUAGES</text>
+  <line x1="44" y1="64" x2="299" y2="64" stroke="#2e251e" />
+  <text x="44" y="92" fill="#faf5f0" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Java · Python</text>
+  <text x="44" y="120" fill="#d6ccc2" font-family="system-ui, sans-serif" font-size="14.5">C · C++</text>
+  <text x="44" y="148" fill="#d6ccc2" font-family="system-ui, sans-serif" font-size="14.5">SQL · Bash / PowerShell</text>
+
+  
+  <rect x="352" y="22" width="295" height="170" rx="10" fill="#1d1714" stroke="#332820" />
+  <text x="372" y="52" fill="#fb7185" font-family="monospace" font-size="14" font-weight="bold">02 // DATABASES</text>
+  <line x1="372" y1="64" x2="627" y2="64" stroke="#2e251e" />
+  <text x="372" y="92" fill="#faf5f0" font-family="system-ui, sans-serif" font-size="15" font-weight="600">MySQL · SQLite</text>
+  <text x="372" y="120" fill="#d6ccc2" font-family="system-ui, sans-serif" font-size="14.5">MongoDB · Redis</text>
+  <text x="372" y="148" fill="#d6ccc2" font-family="system-ui, sans-serif" font-size="14.5">Neo4j · Cassandra · Elastic</text>
+
+  
+  <rect x="680" y="22" width="296" height="170" rx="10" fill="#1d1714" stroke="#332820" />
+  <text x="700" y="52" fill="#f97316" font-family="monospace" font-size="14" font-weight="bold">03 // SYSTEMS &amp; TOOLS</text>
+  <line x1="700" y1="64" x2="956" y2="64" stroke="#2e251e" />
+  <text x="700" y="92" fill="#faf5f0" font-family="system-ui, sans-serif" font-size="15" font-weight="600">JavaFX · Android (CameraX)</text>
+  <text x="700" y="120" fill="#d6ccc2" font-family="system-ui, sans-serif" font-size="14.5">Sockets / UDP · Multithreading</text>
+  <text x="700" y="148" fill="#d6ccc2" font-family="system-ui, sans-serif" font-size="14.5">Git · Makefiles · Linux</text>
+</svg>

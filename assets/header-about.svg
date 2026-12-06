@@ -1,0 +1,6 @@
+<svg width="1000" height="48" viewBox="0 0 1000 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="0" y="30" fill="#f59e0b" font-family="monospace" font-size="16" font-weight="bold">01 /</text>
+  <text x="52" y="30" fill="#faf5f0" font-family="system-ui, sans-serif" font-size="22" font-weight="700">About Me</text>
+  <text x="172" y="30" fill="#8c8077" font-family="monospace" font-size="14">— the mindset behind the code</text>
+  <line x1="0" y1="44" x2="1000" y2="44" stroke="#2e251e" stroke-width="1" />
+</svg>
