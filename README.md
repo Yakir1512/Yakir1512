@@ -26,7 +26,7 @@
   <tr>
     <td valign="top" width="55%">
       <p>
-        I'm a second-year <strong>Computer Science</strong> undergraduate student
+        I'm a third-year <strong>Computer Science</strong> undergraduate student
         at <strong>Ariel University</strong>, driven by a pragmatic, systems-oriented
         approach to software engineering.
       </p>
